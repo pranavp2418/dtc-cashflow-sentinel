@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="description" content="Interactive DTC financial operations simulation with cash forecasting, AP triage, treasury controls and evidence-based evaluation."/><meta name="theme-color" content="#0e1826"/><title>CashFlow Sentinel | DTC Treasury Operations</title><link rel="stylesheet" href="/styles.css"/></head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#overview" aria-label="CashFlow Sentinel overview"><span class="mark"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 3 24 8v7c0 5-4 8-10 11C8 23 4 20 4 15V8L14 3Z" stroke="currentColor" stroke-width="1.6"/><path d="M7 15h4l2-6 3 11 2-5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>cashflow<span class="brand-sub">SENTINEL</span></span></a>
+  <div class="workspace"><span class="ws-icon">N</span><span><strong>Northline Apparel</strong><small>Fictional DTC workspace</small></span></div>
+  <nav aria-label="Workspace navigation"><span class="nav-label">WORKSPACE</span>
+    <button data-tab="overview" class="nav active"><span>◈</span> Overview</button>
+    <button data-tab="forecast" class="nav"><span>▥</span> Cash forecast</button>
+    <button data-tab="ap" class="nav"><span>◫</span> AP triage <span class="count" id="navCount">—</span></button>
+    <button data-tab="treasury" class="nav"><span>◇</span> Treasury</button>
+    <span class="nav-label section-label">AUDIT & OPERATIONS</span>
+    <button data-tab="evaluation" class="nav"><span>✓</span> Evaluation harness</button>
+    <button data-tab="data" class="nav"><span>▤</span> Data & assumptions</button>
+  </nav>
+  <div class="side-bottom"><div class="live-label"><span class="dot"></span> Simulation workspace</div><span>Read-only financial model</span><a href="https://github.com/pranavp2418/dtc-cashflow-sentinel" target="_blank" rel="noopener">Source on GitHub ↗</a></div>
+</aside>
+<main>
+<header class="topbar"><div><span class="eyebrow">FINANCE OPERATIONS / WORKSPACE</span><h1 id="pageTitle">Treasury command center</h1></div><div class="top-actions"><button id="export" class="button secondary" title="Download forecast with spreadsheet formulas">↓ Export model</button><button id="run" class="button primary">▶ Run analysis</button></div></header>
+<div class="scenario-bar"><div><span class="small-label">FORECAST SCENARIO</span><select id="scenario" aria-label="Forecast scenario"><option value="base">Base case</option><option value="inventory">Inventory crunch</option><option value="sales">Sales slowdown</option><option value="ads">Ad-spend spike</option></select></div><div class="scenario-description" id="scenarioDesc">Loading model…</div><span class="tag" id="status" role="status">Loading</span></div>
+<div class="status-line" id="notice" role="status"></div>
+<section class="view" id="view-overview">
+<div class="kpis" id="kpis"></div>
+<div class="overview-grid">
+  <article class="card forecast-card"><div class="card-head"><div><span class="eyebrow">LIQUIDITY INTELLIGENCE</span><h2>13-week cash forecast</h2><p>Weekly close and lowest daily cash vs. required reserve.</p></div><span id="forecastTag" class="tag">—</span></div><div class="chart-legend"><span><i class="legend-dot teal"></i>Closing cash</span><span><i class="legend-dot navy"></i>Low point</span><span><i class="legend-dot orange"></i>14-day floor</span></div><div id="chart" class="chart" aria-label="13 week cash forecast"></div><div class="chart-footer" id="chartFooter"></div></article>
+  <article class="card insight-card"><div class="card-head"><div><span class="eyebrow">AGENT OUTPUT</span><h2>Executive brief</h2><p>Grounded in calculated facts.</p></div><span class="agent-icon">✦</span></div><div id="summary"></div><button class="button text-button" data-jump="evaluation">View evidence & policy checks →</button></article>
+</div>
+<div class="lower-grid"><article class="card"><div class="card-head"><div><h2>Priority decisions</h2><p>Review the highest-risk obligations first.</p></div><button class="button text-button" data-jump="ap">All invoices →</button></div><div id="priority"></div></article>
+<article class="card"><div class="card-head"><div><h2>Working capital timing</h2><p>Illustrative DTC conversion cycle assumptions.</p></div></div><div class="cycle"><div><span>Inventory days</span><strong>62d</strong></div><div><span>Receivable days</span><strong>5d</strong></div><div><span>Payable days</span><strong>−30d</strong></div></div><div class="cycle-total"><span>Cash conversion cycle</span><strong>37 days</strong></div><p class="muted">Goods are paid for before sales settlements clear. The model uses actual simulated cash event dates rather than accrual revenue to avoid overstating liquidity.</p></article></div>
+</section>
+<section class="view hidden" id="view-forecast">
+<div class="section-intro"><h2>13-week rolling direct cash flow</h2><p>Opening bank cash + Shopify payouts + wholesale receipts − operating cash costs − AP payments = closing cash. Lower daily balances drive policy checks.</p></div>
+<article class="card"><div class="card-head"><div><h2>Weekly cash movement</h2><p>USD; calculated from 91 daily cash events.</p></div><button class="button secondary" id="export2">↓ Export formulas</button></div><div id="forecastChart" class="chart large"></div><div class="table-wrap"><table id="forecastTable"></table></div></article>
+</section>
+<section class="view hidden" id="view-ap">
+<div class="section-intro"><h2>Accounts payable triage</h2><p>Separate booked obligations from future commitments. Retain contractual liabilities in the forecast even when a payment requires review.</p></div>
+<div class="kpis ap-kpis" id="apKpis"></div>
+<article class="card"><div class="card-head"><div><h2>Invoice decision queue</h2><p>Policy decisions require a reviewer; no payment execution.</p></div><select id="apFilter" aria-label="Filter decisions"><option value="all">All decisions</option><option>REVIEW</option><option>QUARANTINE</option><option>EARLY DISCOUNT</option><option>PAY ON DUE</option></select></div><div class="table-wrap"><table id="invoiceTable"></table></div></article>
+<article class="card audit-card"><div class="card-head"><div><h2>Reviewer activity</h2><p>Session-only simulated approval log.</p></div><button class="button secondary" id="clearLog">Clear session log</button></div><div id="reviewLog" class="review-log"></div></article>
+</section>
+<section class="view hidden" id="view-treasury">
+<div class="section-intro"><h2>Treasury yield optimization</h2><p>Model excess cash allocation only when the entire forecast remains above the 14-day operating reserve and additional contingency.</p></div>
+<div class="treasury-grid"><article class="card"><div class="card-head"><div><h2>Sweep policy inputs</h2><p>Hypothetical annual yield; not a product quote.</p></div></div><label class="field">Illustrative APY % <input id="apy" type="number" value="4.25" step="0.25" min="0" max="20"/></label><label class="field">Additional contingency ($) <input id="buffer" type="number" value="5000" min="0" max="100000" step="1000"/></label><button class="button primary full" id="recalculate">Recalculate proposal</button><div id="treasuryPolicy" class="policy-box"></div></article>
+<article class="card"><div class="card-head"><div><h2>Proposed allocation</h2><p>No funds are actually transferred.</p></div><span class="tag" id="sweepTag">—</span></div><div id="allocation"></div><button id="approveSweep" class="button secondary full">Record simulated approval</button><p class="muted">Approval records a review acknowledgment only. Model numbers are unchanged and no banking API is connected.</p></article></div>
+<article class="card"><div class="card-head"><div><h2>Pre- and post-sweep forecast</h2><p>Conservative model assumes the allocated principal is unavailable for 91 days.</p></div></div><div id="treasuryChart" class="chart large"></div></article>
+</section>
+<section class="view hidden" id="view-evaluation">
+<div class="section-intro"><h2>Evaluation harness</h2><p>Deterministic checks exercise normal and adversarial scenarios, including duplicate invoice conflicts, cash floor breaches and formula identities.</p></div>
+<div class="evaluation-grid"><article class="card"><div class="card-head"><div><h2>Financial policy tests</h2><p>Executable Python invariants across all four scenarios.</p></div><span id="evalScore" class="tag">—</span></div><div id="tests"></div></article><article class="card"><div class="card-head"><div><h2>Decision evidence trail</h2><p>Inspectable inputs, checks and outputs — not private reasoning.</p></div></div><div id="audit"></div><div class="policy-box"><b>Model layer</b><p>Public demo runs the deterministic agent workflow with no external credentials. Optional Claude adapter orders verified evidence IDs; invalid outputs fall back to deterministic evidence. It cannot change amounts or initiate actions.</p></div></article></div>
+</section>
+<section class="view hidden" id="view-data">
+<div class="section-intro"><h2>Data & assumptions</h2><p>All data is fictional and reproducible. The model starts January 4, 2027. No customer or bank information is used.</p></div>
+<div class="lower-grid"><article class="card"><div class="card-head"><h2>Source artifacts</h2></div><div id="sources"></div><button id="exportEvents" class="button secondary full">Download source cash events CSV</button></article><article class="card"><div class="card-head"><h2>Financial policy</h2></div><div id="assumptions"></div></article></div>
+<article class="card"><div class="card-head"><div><h2>Scheduled cash events</h2><p>Net Shopify payouts, wholesale collections and operating expenses.</p></div></div><div class="table-wrap"><table id="eventsTable"></table></div></article>
+</section>
+<footer>CashFlow Sentinel · Independent portfolio simulation · Synthetic data · No real payment, investment or treasury instructions executed.</footer>
+</main></div><dialog id="decisionDialog"><form method="dialog"><div class="card-head"><div><span class="eyebrow">HUMAN IN THE LOOP</span><h2 id="dialogTitle">Review decision</h2></div><button value="cancel" class="x" aria-label="Close">×</button></div><p id="dialogEvidence"></p><label class="field">Reviewer note<textarea id="reviewNotes" placeholder="Document why you agree or escalate." rows="3"></textarea></label><div class="dialog-actions"><button value="cancel" class="button secondary">Cancel</button><button value="escalate" class="button warning">Escalate</button><button value="approve" class="button primary">Acknowledge simulation</button></div></form></dialog>
+<script src="/app.js" defer></script>
+</body></html>

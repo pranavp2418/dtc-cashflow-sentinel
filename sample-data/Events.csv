@@ -1,0 +1,76 @@
+id,date,kind,amount,label
+SP-01-1,2027-01-05,shopify,13520.0,Net Shopify settlement
+SP-01-2,2027-01-07,shopify,11830.0,Net Shopify settlement
+SP-01-3,2027-01-09,shopify,8450.0,Net Shopify settlement
+OP-01-0,2027-01-04,opex,4700.0,Subscriptions & rent allocation
+OP-01-1,2027-01-06,opex,9000.0,Meta advertising
+SP-02-1,2027-01-12,shopify,15600.0,Net Shopify settlement
+SP-02-2,2027-01-14,shopify,13650.0,Net Shopify settlement
+SP-02-3,2027-01-16,shopify,9750.0,Net Shopify settlement
+OP-02-0,2027-01-11,opex,4700.0,Subscriptions & rent allocation
+OP-02-1,2027-01-13,opex,9000.0,Meta advertising
+SP-03-1,2027-01-19,shopify,17120.0,Net Shopify settlement
+SP-03-2,2027-01-21,shopify,14980.0,Net Shopify settlement
+SP-03-3,2027-01-23,shopify,10700.0,Net Shopify settlement
+OP-03-0,2027-01-18,opex,4700.0,Subscriptions & rent allocation
+OP-03-1,2027-01-20,opex,9000.0,Meta advertising
+SP-04-1,2027-01-26,shopify,14600.0,Net Shopify settlement
+SP-04-2,2027-01-28,shopify,12775.0,Net Shopify settlement
+SP-04-3,2027-01-30,shopify,9125.0,Net Shopify settlement
+OP-04-0,2027-01-25,opex,4700.0,Subscriptions & rent allocation
+OP-04-1,2027-01-27,opex,9000.0,Meta advertising
+SP-05-1,2027-02-02,shopify,19000.0,Net Shopify settlement
+SP-05-2,2027-02-04,shopify,16625.0,Net Shopify settlement
+SP-05-3,2027-02-06,shopify,11875.0,Net Shopify settlement
+OP-05-0,2027-02-01,opex,4700.0,Subscriptions & rent allocation
+OP-05-1,2027-02-03,opex,9000.0,Meta advertising
+SP-06-1,2027-02-09,shopify,15440.0,Net Shopify settlement
+SP-06-2,2027-02-11,shopify,13510.0,Net Shopify settlement
+SP-06-3,2027-02-13,shopify,9650.0,Net Shopify settlement
+OP-06-0,2027-02-08,opex,4700.0,Subscriptions & rent allocation
+OP-06-1,2027-02-10,opex,9000.0,Meta advertising
+SP-07-1,2027-02-16,shopify,16480.0,Net Shopify settlement
+SP-07-2,2027-02-18,shopify,14420.0,Net Shopify settlement
+SP-07-3,2027-02-20,shopify,10300.0,Net Shopify settlement
+OP-07-0,2027-02-15,opex,4700.0,Subscriptions & rent allocation
+OP-07-1,2027-02-17,opex,9000.0,Meta advertising
+SP-08-1,2027-02-23,shopify,18000.0,Net Shopify settlement
+SP-08-2,2027-02-25,shopify,15750.0,Net Shopify settlement
+SP-08-3,2027-02-27,shopify,11250.0,Net Shopify settlement
+OP-08-0,2027-02-22,opex,4700.0,Subscriptions & rent allocation
+OP-08-1,2027-02-24,opex,9000.0,Meta advertising
+SP-09-1,2027-03-02,shopify,15640.0,Net Shopify settlement
+SP-09-2,2027-03-04,shopify,13685.0,Net Shopify settlement
+SP-09-3,2027-03-06,shopify,9775.0,Net Shopify settlement
+OP-09-0,2027-03-01,opex,4700.0,Subscriptions & rent allocation
+OP-09-1,2027-03-03,opex,9000.0,Meta advertising
+SP-10-1,2027-03-09,shopify,19200.0,Net Shopify settlement
+SP-10-2,2027-03-11,shopify,16800.0,Net Shopify settlement
+SP-10-3,2027-03-13,shopify,12000.0,Net Shopify settlement
+OP-10-0,2027-03-08,opex,4700.0,Subscriptions & rent allocation
+OP-10-1,2027-03-10,opex,9000.0,Meta advertising
+SP-11-1,2027-03-16,shopify,17400.0,Net Shopify settlement
+SP-11-2,2027-03-18,shopify,15225.0,Net Shopify settlement
+SP-11-3,2027-03-20,shopify,10875.0,Net Shopify settlement
+OP-11-0,2027-03-15,opex,4700.0,Subscriptions & rent allocation
+OP-11-1,2027-03-17,opex,9000.0,Meta advertising
+SP-12-1,2027-03-23,shopify,18480.0,Net Shopify settlement
+SP-12-2,2027-03-25,shopify,16170.0,Net Shopify settlement
+SP-12-3,2027-03-27,shopify,11550.0,Net Shopify settlement
+OP-12-0,2027-03-22,opex,4700.0,Subscriptions & rent allocation
+OP-12-1,2027-03-24,opex,9000.0,Meta advertising
+SP-13-1,2027-03-30,shopify,16720.0,Net Shopify settlement
+SP-13-2,2027-04-01,shopify,14630.0,Net Shopify settlement
+SP-13-3,2027-04-03,shopify,10450.0,Net Shopify settlement
+OP-13-0,2027-03-29,opex,4700.0,Subscriptions & rent allocation
+OP-13-1,2027-03-31,opex,9000.0,Meta advertising
+PAY-04,2027-01-08,opex,18000.0,Payroll
+PAY-18,2027-01-22,opex,18000.0,Payroll
+PAY-32,2027-02-05,opex,18000.0,Payroll
+PAY-46,2027-02-19,opex,18000.0,Payroll
+PAY-60,2027-03-05,opex,18000.0,Payroll
+PAY-74,2027-03-19,opex,18000.0,Payroll
+PAY-88,2027-04-02,opex,18000.0,Payroll
+AR-1,2027-01-13,ar,9500.0,Wholesale customer receipt
+AR-2,2027-02-04,ar,12000.0,Wholesale customer receipt
+AR-3,2027-03-11,ar,8500.0,Wholesale customer receipt

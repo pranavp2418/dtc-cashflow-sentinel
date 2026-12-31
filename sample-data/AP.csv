@@ -1,0 +1,14 @@
+id,vendor,ref,amount,issued,due,category,discount_pct,discount_date
+AP-1001,Northline Textiles,NT-883,34000.0,2026-12-17,2027-01-16,Inventory,2,2027-01-07
+AP-1002,Ocean Freight Co.,OF-281,6800.0,2026-12-13,2027-01-12,Freight,0,
+AP-1003,Northline Textiles,NT-912,52000.0,2026-12-28,2027-01-27,Inventory,1.5,2027-01-15
+AP-1004,Boxcraft Studio,BC-111,9200.0,2026-12-23,2027-01-22,Packaging,0,
+AP-1005,Northline Textiles,NT-1012,38000.0,2027-01-18,2027-02-17,Inventory,2,2027-02-03
+AP-1006,Studio Fulfillment,SF-109,12400.0,2027-01-01,2027-01-31,Fulfillment,0,
+AP-1007,Northline Textiles,NT-1201,28000.0,2027-02-06,2027-03-08,Inventory,0,
+AP-1008,Northline Textiles,NT-1252,21000.0,2027-02-20,2027-03-22,Inventory,0,
+AP-1009,Kite Creative,KC-217,5500.0,2026-11-30,2026-12-30,Services,0,
+AP-1010,Ocean Freight Co.,OF-281,6800.0,2026-12-13,2027-01-12,Freight,0,
+AP-1011,Studio Fulfillment,SF-180,10800.0,2027-01-31,2027-03-02,Fulfillment,0,
+AP-1012,Boxcraft Studio,BC-163,8500.0,2027-02-03,2027-03-05,Packaging,0,
+AP-1013,Kite Creative,KC-245,3600.0,2027-02-18,2027-03-20,Services,0,
