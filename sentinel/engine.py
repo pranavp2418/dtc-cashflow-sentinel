@@ -166,7 +166,7 @@ def plan(scenario="base",apy=4.25,buffer=5000,*,custom=None):
       {"stage":"AP triage","result":"REVIEW" if duplicates else "PASS","evidence":f"{len(duplicates)} duplicate(s) quarantined; {money(dup)} excluded; primary liabilities retained."},
       {"stage":"Liquidity forecast","result":"REVIEW" if shortage else "PASS","evidence":f"Lowest daily cushion {money(min_row['headroom'])} on {min_row['date']} (Week {min_row['day']//7+1})."},
       {"stage":"Discount optimizer","result":"PASS","evidence":f"{len(discounts)} discounts selected; estimated savings {money(sum(discounts.values()))}; no early payment without a positive net benefit and safe reserve."},
-      {"stage":"Treasury optimizer","result":"PASS","evidence":f"Proposed {money(sweep)} sweep; 14-day operating floor and {money(cents(buffer))} contingency preserved over entire model horizon."},
+      {"stage":"Treasury optimizer","result":"PASS","evidence":(f"Sweep blocked: forecast already falls {money(shortage)} below the operating floor; no treasury allocation can worsen the breach." if shortage else f"No sweep: headroom does not support an additional $1,000 allocation under the reserve and contingency policy." if not sweep else f"Proposed {money(sweep)} sweep; 14-day operating floor and {money(cents(buffer))} contingency preserved over entire model horizon.")},
       {"stage":"Human review","result":"PENDING","evidence":f"{len(issues)} anomalies/at-risk obligations; recommendations are non-executable simulations."},
     ]
     summary=[]
